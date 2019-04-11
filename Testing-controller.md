@@ -1,7 +1,4 @@
-#Clound Life
-Files Saas
-
-## Testing controller
+#Testing controller
 1) Add Route attribute and TestController attribute to the class.
 ```csharp
     [Route("api/[controller]")]
